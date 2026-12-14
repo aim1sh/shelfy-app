@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/set_topbar"
+        layout="@layout/view_top_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="40dp">
+
+            <!-- Profile header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="24dp"
+                android:paddingTop="24dp">
+
+                <com.shelfy.app.ui.designsystem.AvatarView
+                    android:id="@+id/set_avatar"
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    app:avatarSize="52dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/set_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/font_playfair"
+                        android:textColor="?attr/shelfyTextPrimary"
+                        android:textSize="20sp"
+                        tools:text="Eleanor Marsh" />
+
+                    <TextView
+                        android:id="@+id/set_handle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/font_ibm_plex_mono"
+                        android:textColor="?attr/shelfyTextSecondary"
+                        android:textSize="11sp"
+                        tools:text="@eleanor.reads" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Account group -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:paddingHorizontal="24dp"
+                android:text="Account"
+                android:textAppearance="@style/TextAppearance.Shelfy.Label" />
+
+            <LinearLayout
+                android:id="@+id/set_account_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_card_border"
+                android:orientation="vertical" />
+
+            <!-- Preferences group -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:paddingHorizontal="24dp"
+                android:text="Preferences"
+                android:textAppearance="@style/TextAppearance.Shelfy.Label" />
+
+            <LinearLayout
+                android:id="@+id/set_prefs_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_card_border"
+                android:orientation="vertical" />
+
+            <!-- Debug tools group -->
+            <LinearLayout
+                android:id="@+id/set_debug_section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:paddingHorizontal="24dp"
+                    android:text="Developer"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Label" />
+
+                <LinearLayout
+                    android:id="@+id/set_debug_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_card_border"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <!-- Log out -->
+            <LinearLayout
+                android:id="@+id/set_logout_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="28dp"
+                android:background="@drawable/bg_card_border"
+                android:orientation="vertical" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:text="Shelfy · Version 1.0 · Printed in Edinburgh"
+                android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                android:textSize="10sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

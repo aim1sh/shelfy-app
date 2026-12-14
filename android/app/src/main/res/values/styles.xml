@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Typography TextAppearances -->
+    <style name="TextAppearance.Shelfy.Display.PageTitle" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="fontFamily">@font/font_cormorant</item>
+        <item name="android:fontFamily">@font/font_cormorant</item>
+        <item name="android:textSize">40sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+        <item name="android:lineSpacingMultiplier">0.98</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Display.Onboarding" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/font_cormorant</item>
+        <item name="android:fontFamily">@font/font_cormorant</item>
+        <item name="android:textSize">38sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+        <item name="android:lineSpacingMultiplier">1.02</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Display.Section" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/font_cormorant</item>
+        <item name="android:fontFamily">@font/font_cormorant</item>
+        <item name="android:textSize">27sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+        <item name="android:lineSpacingMultiplier">1.05</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Display.Card" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/font_cormorant</item>
+        <item name="android:fontFamily">@font/font_cormorant</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+        <item name="android:lineSpacingMultiplier">1.08</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Display.Quote" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/font_cormorant</item>
+        <item name="android:fontFamily">@font/font_cormorant</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Brand.Number" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/font_playfair</item>
+        <item name="android:fontFamily">@font/font_playfair</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Brand.Wordmark" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/font_playfair</item>
+        <item name="android:fontFamily">@font/font_playfair</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/font_lora</item>
+        <item name="android:fontFamily">@font/font_lora</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+        <item name="android:lineSpacingMultiplier">1.6</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Body.Small" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/font_lora</item>
+        <item name="android:fontFamily">@font/font_lora</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/shelfyTextSecondary</item>
+        <item name="android:lineSpacingMultiplier">1.55</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Body.Ruled" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/font_lora</item>
+        <item name="android:fontFamily">@font/font_lora</item>
+        <item name="android:textSize">16.5sp</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.UI" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/font_dm_sans</item>
+        <item name="android:fontFamily">@font/font_dm_sans</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.UI.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/font_dm_sans</item>
+        <item name="android:fontFamily">@font/font_dm_sans</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.14</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Label" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/font_ibm_plex_mono</item>
+        <item name="android:fontFamily">@font/font_ibm_plex_mono</item>
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.16</item>
+        <item name="android:textColor">?attr/shelfyTextSecondary</item>
+    </style>
+
+    <style name="TextAppearance.Shelfy.Mono" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/font_ibm_plex_mono</item>
+        <item name="android:fontFamily">@font/font_ibm_plex_mono</item>
+        <item name="android:textSize">11.5sp</item>
+        <item name="android:textColor">?attr/shelfyTextSecondary</item>
+    </style>
+
+    <!-- Shape Appearances -->
+    <style name="ShapeAppearance.Shelfy.Control" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_control</item>
+    </style>
+
+    <style name="ShapeAppearance.Shelfy.Pill" parent="ShapeAppearance.Material3.Corner.Full">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.Shelfy.Sheet" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/radius_sheet_top</item>
+        <item name="cornerSizeTopRight">@dimen/radius_sheet_top</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="Widget.Shelfy.Button" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:minHeight">@dimen/btn_md</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Shelfy.UI.Button</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Shelfy.Control</item>
+        <item name="rippleColor">@color/ink_08</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconSize">16dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="android:stateListAnimator">@animator/btn_press</item>
+    </style>
+
+    <style name="Widget.Shelfy.Button.Primary" parent="Widget.Shelfy.Button">
+        <item name="backgroundTint">@color/selector_btn_primary</item>
+        <item name="android:textColor">@color/parchment</item>
+        <item name="iconTint">@color/parchment</item>
+    </style>
+
+    <style name="Widget.Shelfy.Button.Forest" parent="Widget.Shelfy.Button">
+        <item name="backgroundTint">@color/selector_btn_forest</item>
+        <item name="android:textColor">@color/parchment</item>
+        <item name="iconTint">@color/parchment</item>
+    </style>
+
+    <style name="Widget.Shelfy.Button.Outline" parent="Widget.Shelfy.Button">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="strokeColor">@color/ink_80</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+        <item name="iconTint">?attr/shelfyTextPrimary</item>
+    </style>
+
+    <style name="Widget.Shelfy.Button.Ghost" parent="Widget.Shelfy.Button">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">?attr/shelfyAccent</item>
+        <item name="iconTint">?attr/shelfyAccent</item>
+    </style>
+
+    <style name="Widget.Shelfy.Button.Quiet" parent="Widget.Shelfy.Button">
+        <item name="backgroundTint">?attr/shelfySurface</item>
+        <item name="android:textColor">?attr/shelfyTextPrimary</item>
+        <item name="iconTint">?attr/shelfyTextPrimary</item>
+    </style>
+
+    <!-- Chip Style -->
+    <style name="Widget.Shelfy.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:minHeight">@dimen/chip_height</item>
+        <item name="chipMinHeight">@dimen/chip_height</item>
+        <item name="chipCornerRadius">18dp</item>
+        <item name="chipBackgroundColor">@color/selector_chip_bg</item>
+        <item name="chipStrokeColor">@color/selector_chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/selector_chip_text</item>
+        <item name="android:fontFamily">@font/font_dm_sans</item>
+        <item name="android:textSize">13sp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipStartPadding">16dp</item>
+        <item name="chipEndPadding">16dp</item>
+        <item name="rippleColor">@color/ink_08</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+    </style>
+
+    <!-- Bottom Sheet Style -->
+    <style name="ThemeOverlay.Shelfy.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Shelfy.BottomSheet</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+    <style name="Widget.Shelfy.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Shelfy.Sheet</item>
+        <item name="backgroundTint">?attr/shelfyBackground</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+</resources>

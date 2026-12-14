@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:paddingTop="8dp">
+
+    <LinearLayout
+        android:id="@+id/note_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card_border"
+        android:clickable="true"
+        android:elevation="3dp"
+        android:focusable="true"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <!-- Burgundy date block -->
+        <LinearLayout
+            android:layout_width="44dp"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingEnd="10dp">
+
+            <TextView
+                android:id="@+id/note_day"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/font_playfair"
+                android:includeFontPadding="false"
+                android:textColor="@color/burgundy"
+                android:textSize="24sp"
+                tools:text="12" />
+
+            <TextView
+                android:id="@+id/note_month"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/font_ibm_plex_mono"
+                android:letterSpacing="0.12"
+                android:textColor="?attr/shelfyTextSecondary"
+                android:textSize="9.5sp"
+                tools:text="MAR" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/burgundy_30" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/note_kind"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                    android:textSize="9.5sp"
+                    tools:text="Reflection" />
+
+                <TextView
+                    android:id="@+id/note_draft_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_card_border"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="1dp"
+                    android:text="DRAFT"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                    android:textColor="@color/gold"
+                    android:textSize="9sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/note_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/font_cormorant"
+                android:textColor="?attr/shelfyTextPrimary"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                tools:text="On Stevens and the art of not saying" />
+
+            <TextView
+                android:id="@+id/note_body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/font_lora"
+                android:lineSpacingMultiplier="1.5"
+                android:maxLines="3"
+                android:textColor="?attr/shelfyTextPrimary"
+                android:textSize="13.5sp"
+                tools:text="Finished the scene with the letter tonight." />
+
+            <LinearLayout
+                android:id="@+id/note_meta_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/note_book_chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:background="?attr/shelfySurface"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="4dp"
+                    android:visibility="gone">
+
+                    <com.shelfy.app.ui.designsystem.BookCoverView
+                        android:id="@+id/note_book_cover"
+                        android:layout_width="16dp"
+                        android:layout_height="24dp"
+                        app:coverWidth="16dp" />
+
+                    <TextView
+                        android:id="@+id/note_book_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/font_dm_sans"
+                        android:maxLines="1"
+                        android:maxWidth="130dp"
+                        android:textColor="?attr/shelfyTextPrimary"
+                        android:textSize="11.5sp"
+                        android:textStyle="italic" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/note_tags"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/font_ibm_plex_mono"
+                    android:maxLines="1"
+                    android:textColor="?attr/shelfyAccent"
+                    android:textSize="10.5sp"
+                    tools:text="#restraint #memory" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Translucent gold washi tape -->
+    <View
+        android:layout_width="64dp"
+        android:layout_height="16dp"
+        android:layout_gravity="top|center_horizontal"
+        android:background="@color/gold_30"
+        android:elevation="4dp"
+        android:rotation="-3" />
+</FrameLayout>

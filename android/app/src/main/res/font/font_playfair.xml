@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<font-family xmlns:app="http://schemas.android.com/apk/res-auto">
+    <font app:fontStyle="normal" app:fontWeight="400" app:font="@font/playfair_display_regular" />
+    <font app:fontStyle="italic" app:fontWeight="400" app:font="@font/playfair_display_italic" />
+    <font app:fontStyle="normal" app:fontWeight="500" app:font="@font/playfair_display_medium" />
+    <font app:fontStyle="italic" app:fontWeight="500" app:font="@font/playfair_display_medium_italic" />
+    <font app:fontStyle="normal" app:fontWeight="600" app:font="@font/playfair_display_semibold" />
+    <font app:fontStyle="italic" app:fontWeight="600" app:font="@font/playfair_display_semibold_italic" />
+</font-family>

@@ -1,0 +1,131 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function validString(val, maxLen) {
+      return val is string && val.size() <= maxLen;
+    }
+
+    function validRating(val) {
+      return (val is int || val is float) && val >= 0 && val <= 5;
+    }
+
+    // Books catalog: read-only for clients (counters updated via Functions or admin)
+    match /books/{bookId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Username uniqueness index
+    match /usernames/{handle} {
+      allow read: if true;
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+      allow update: if false;
+    }
+
+    // User profiles & private subcollections
+    match /users/{uid} {
+      allow read: if isOwner(uid)
+        || (resource.data.settings == null || resource.data.settings.privateProfile != true);
+      allow create: if isOwner(uid)
+        && validString(request.resource.data.name, 80)
+        && validString(request.resource.data.handle, 30)
+        && validString(request.resource.data.bio, 160);
+      allow update: if isOwner(uid)
+        && validString(request.resource.data.name, 80)
+        && validString(request.resource.data.handle, 30)
+        && validString(request.resource.data.bio, 160);
+      allow delete: if false;
+
+      match /shelf/{bookId} {
+        allow read: if isOwner(uid)
+          || get(/databases/$(database)/documents/users/$(uid)).data.settings.privateProfile != true;
+        allow write: if isOwner(uid)
+          && request.resource.data.status in ['want', 'reading', 'read', 'dnf']
+          && validRating(request.resource.data.rating);
+      }
+
+      match /journal/{entryId} {
+        allow read, write: if isOwner(uid);
+      }
+
+      match /savedQuotes/{quoteId} {
+        allow read, write: if isOwner(uid);
+      }
+
+      match /lists/{listId} {
+        allow read: if isOwner(uid) || resource.data.isPublic == true;
+        allow write: if isOwner(uid);
+      }
+
+      match /notifications/{noticeId} {
+        allow read, update, delete: if isOwner(uid);
+        allow create: if signedIn() && request.resource.data.fromUid == request.auth.uid;
+      }
+    }
+
+    // Follows
+    match /follows/{followId} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.follower == request.auth.uid
+        && followId == request.auth.uid + '_' + request.resource.data.followed;
+      allow delete: if signedIn() && resource.data.follower == request.auth.uid;
+      allow update: if false;
+    }
+
+    // Reviews
+    match /reviews/{reviewId} {
+      allow read: if resource.data.isPublic == true || isOwner(resource.data.uid);
+      allow create, update: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && validRating(request.resource.data.rating)
+        && validString(request.resource.data.text, 5000);
+      allow delete: if isOwner(resource.data.uid);
+
+      match /likes/{uid} {
+        allow read: if signedIn();
+        allow create, delete: if isOwner(uid);
+      }
+
+      match /comments/{commentId} {
+        allow read: if signedIn();
+        allow create: if signedIn()
+          && request.resource.data.uid == request.auth.uid
+          && validString(request.resource.data.text, 1000);
+        allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+      }
+    }
+
+    // Activity feed
+    match /activity/{activityId} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && (!('text' in request.resource.data) || validString(request.resource.data.text, 5000));
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+
+      match /likes/{uid} {
+        allow read: if signedIn();
+        allow create, delete: if isOwner(uid);
+      }
+
+      match /comments/{commentId} {
+        allow read: if signedIn();
+        allow create: if signedIn()
+          && request.resource.data.uid == request.auth.uid
+          && validString(request.resource.data.text, 1000);
+        allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+      }
+    }
+  }
+}

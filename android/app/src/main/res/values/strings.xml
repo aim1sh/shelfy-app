@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shelfy</string>
+    <string name="splash_vol">Vol. I · Est. MMXXV</string>
+    <string name="splash_tagline">A little corner of the literary world.</string>
+    <string name="splash_loading">Opening the stacks</string>
+    <string name="splash_enter_desc">Enter Shelfy</string>
+
+    <string name="skip">Skip</string>
+    <string name="continue_label">Continue</string>
+    <string name="get_started">Get Started</string>
+
+    <string name="onboard_1_kicker">I / III · The Collection</string>
+    <string name="onboard_1_title">Every story deserves a place.</string>
+    <string name="onboard_1_body">Gather every book you have loved, abandoned, or are longing to begin into your own little library, shelved just the way you like.</string>
+
+    <string name="onboard_2_kicker">II / III · The Reading Room</string>
+    <string name="onboard_2_title">Find stories. Share thoughts.</string>
+    <string name="onboard_2_body">Browse a curated bookstore of classics and hidden gems, rate what you read, and trade reviews with readers who share your taste.</string>
+
+    <string name="onboard_3_kicker">III / III · The Diary</string>
+    <string name="onboard_3_title">Your reading life, beautifully kept.</string>
+    <string name="onboard_3_body">Mark your page, track your progress, and keep a journal of quotes, notes, and reflections that grows with every book.</string>
+
+    <string name="auth_signup_sub">Create your free library card to start shelving, reviewing, and journaling.</string>
+    <string name="auth_login_sub">Your shelves are exactly where you left them.</string>
+    <string name="auth_tab_signup">Sign Up</string>
+    <string name="auth_tab_login">Log In</string>
+    <string name="auth_email_label">Email address</string>
+    <string name="auth_email_hint">you@example.com</string>
+    <string name="auth_pw_label">Password</string>
+    <string name="auth_pw_hint">At least 6 characters</string>
+    <string name="auth_forgot">Forgot password?</string>
+    <string name="auth_create_account">Create Account</string>
+    <string name="auth_busy">Opening your library…</string>
+    <string name="auth_google">Continue with Google</string>
+    <string name="auth_or">or</string>
+    <string name="auth_err_email">Please enter a valid email address.</string>
+    <string name="auth_err_pw">Use at least 6 characters.</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_discover">Discover</string>
+    <string name="tab_shelf">My Shelf</string>
+    <string name="tab_journal">Journal</string>
+    <string name="tab_profile">Profile</string>
+
+    <string name="offline_banner">OFFLINE · CHANGES WILL SYNC</string>
+    <string name="try_again">Try again</string>
+    <string name="error_generic_title">The stacks are momentarily unreachable.</string>
+    <string name="error_generic_body">Check your connection and try again.</string>
+
+    <string name="status_want">Want to Read</string>
+    <string name="status_reading">Currently Reading</string>
+    <string name="status_read">Read</string>
+    <string name="status_dnf">Did Not Finish</string>
+
+    <string name="stamp_circular_text">SHELFY · EX LIBRIS · A LITTLE CORNER ·</string>
+
+    <plurals name="books_open_nightstand">
+        <item quantity="zero">You have 0 books open on the nightstand.</item>
+        <item quantity="one">You have 1 book open on the nightstand.</item>
+        <item quantity="other">You have %d books open on the nightstand.</item>
+    </plurals>
+    <plurals name="search_results_count">
+        <item quantity="one">%1$d result for “%2$s”</item>
+        <item quantity="other">%1$d results for “%2$s”</item>
+    </plurals>
+    <plurals name="notes_count">
+        <item quantity="one">%d note</item>
+        <item quantity="other">%d notes</item>
+    </plurals>
+</resources>

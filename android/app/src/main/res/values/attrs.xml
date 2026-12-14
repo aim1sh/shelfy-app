@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Semantic Theme Attributes for Parchment / Antique / Lamplight -->
+    <attr name="shelfyBackground" format="color" />
+    <attr name="shelfyBackgroundTranslucent" format="color" />
+    <attr name="shelfySurface" format="color" />
+    <attr name="shelfySurfaceMuted" format="color" />
+    <attr name="shelfyTextPrimary" format="color" />
+    <attr name="shelfyTextSecondary" format="color" />
+    <attr name="shelfyAccent" format="color" />
+    <attr name="shelfyAccentPressed" format="color" />
+    <attr name="shelfyForest" format="color" />
+    <attr name="shelfyGold" format="color" />
+    <attr name="shelfyRule" format="color" />
+    <attr name="shelfyRipple" format="color" />
+    <attr name="shelfyIsDark" format="boolean" />
+
+    <declare-styleable name="EmblemView">
+        <attr name="stamp" format="boolean" />
+        <attr name="emblemColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="SectionHeaderView">
+        <attr name="sectionNo" format="string" />
+        <attr name="sectionKicker" format="string" />
+        <attr name="sectionTitle" format="string" />
+        <attr name="sectionAction" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="BookCoverView">
+        <attr name="coverWidth" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="StarsView">
+        <attr name="starValue" format="float" />
+        <attr name="starSize" format="dimension" />
+        <attr name="starFillColor" format="color" />
+        <attr name="starEmptyColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="StarInputView">
+        <attr name="starInputValue" format="float" />
+        <attr name="starInputSize" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="AvatarView">
+        <attr name="avatarSize" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="InkProgressView">
+        <attr name="inkProgress" format="float" />
+        <attr name="inkThickness" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="EmptyStateView">
+        <attr name="emptyIcon" format="reference" />
+        <attr name="emptyTitle" format="string" />
+        <attr name="emptyBody" format="string" />
+        <attr name="emptyAction" format="string" />
+    </declare-styleable>
+</resources>

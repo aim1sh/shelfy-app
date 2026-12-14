@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingVertical="20dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.shelfy.app.ui.designsystem.AvatarView
+            android:id="@+id/act_avatar"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            app:avatarSize="34dp" />
+
+        <LinearLayout
+            android:id="@+id/act_author_area"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/act_author_line"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/font_dm_sans"
+                android:textSize="13.5sp"
+                tools:text="Iris Calloway reviewed" />
+
+            <TextView
+                android:id="@+id/act_handle_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/font_ibm_plex_mono"
+                android:textColor="?attr/shelfyTextSecondary"
+                android:textSize="10.5sp"
+                tools:text="@marginalia · 2h ago" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/act_milestone_flag"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_flag"
+            android:visibility="gone"
+            app:tint="@color/gold" />
+    </LinearLayout>
+
+    <!-- Body -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="horizontal">
+
+        <com.shelfy.app.ui.designsystem.BookCoverView
+            android:id="@+id/act_cover"
+            android:layout_width="70dp"
+            android:layout_height="105dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/act_book_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/font_cormorant"
+                android:textColor="?attr/shelfyTextPrimary"
+                android:textSize="19sp"
+                android:textStyle="bold|italic"
+                tools:text="Stoner" />
+
+            <TextView
+                android:id="@+id/act_book_meta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/font_ibm_plex_mono"
+                android:letterSpacing="0.12"
+                android:textAllCaps="true"
+                android:textColor="?attr/shelfyTextSecondary"
+                android:textSize="10.5sp"
+                tools:text="JOHN WILLIAMS · 1965" />
+
+            <com.shelfy.app.ui.designsystem.StarsView
+                android:id="@+id/act_stars"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/act_meta_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"
+                tools:text="50 BOOKS READ THIS YEAR" />
+
+            <TextView
+                android:id="@+id/act_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/font_lora"
+                android:lineSpacingMultiplier="1.5"
+                android:textColor="?attr/shelfyTextPrimary"
+                android:textSize="14sp"
+                android:visibility="gone"
+                tools:text="A whole life, rendered without a single false note." />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Footer -->
+    <LinearLayout
+        android:id="@+id/act_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
+        android:paddingStart="86dp">
+
+        <LinearLayout
+            android:id="@+id/act_like_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:id="@+id/act_like_icon"
+                android:layout_width="17dp"
+                android:layout_height="17dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_heart" />
+
+            <TextView
+                android:id="@+id/act_like_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:fontFamily="@font/font_ibm_plex_mono"
+                android:textSize="11.5sp"
+                tools:text="128" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/act_comment_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="8dp">
+
+            <ImageView
+                android:id="@+id/act_comment_icon"
+                android:layout_width="17dp"
+                android:layout_height="17dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_comment"
+                app:tint="?attr/shelfyTextSecondary" />
+
+            <TextView
+                android:id="@+id/act_comment_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:fontFamily="@font/font_ibm_plex_mono"
+                android:textColor="?attr/shelfyTextSecondary"
+                android:textSize="11.5sp"
+                tools:text="14" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

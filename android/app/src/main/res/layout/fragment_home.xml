@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <!-- Masthead -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.shelfy.app.ui.designsystem.EmblemView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    app:emblemColor="@color/burgundy" />
+
+                <com.shelfy.app.ui.designsystem.WordmarkView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:textSize="26sp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <FrameLayout
+                    android:layout_width="@dimen/hit_target"
+                    android:layout_height="@dimen/hit_target">
+
+                    <ImageButton
+                        android:id="@+id/home_bell_btn"
+                        android:layout_width="@dimen/hit_target"
+                        android:layout_height="@dimen/hit_target"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Notifications"
+                        android:src="@drawable/ic_bell"
+                        app:tint="?attr/shelfyTextPrimary" />
+
+                    <View
+                        android:id="@+id/home_bell_badge"
+                        android:layout_width="10dp"
+                        android:layout_height="10dp"
+                        android:layout_gravity="top|end"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/bg_badge_dot"
+                        android:visibility="gone"
+                        tools:visibility="visible" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- Newspaper double rule block -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/ink_80" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="3dp"
+                    android:background="@color/ink_30" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="6dp">
+
+                    <TextView
+                        android:id="@+id/home_date_label"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                        android:textColor="?attr/shelfyTextPrimary"
+                        tools:text="WED · 12 MARCH" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Edition No. 47"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                        android:textColor="?attr/shelfyTextPrimary" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/ink_30" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="3dp"
+                    android:background="@color/ink_80" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/home_greeting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textAppearance="@style/TextAppearance.Shelfy.Display.PageTitle"
+                tools:text="Good evening,\nreader." />
+
+            <TextView
+                android:id="@+id/home_nightstand_count"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textAppearance="@style/TextAppearance.Shelfy.Body.Small"
+                android:textStyle="italic"
+                tools:text="You have 3 books open on the nightstand." />
+        </LinearLayout>
+
+        <!-- No. 01 Between the Pages -->
+        <com.shelfy.app.ui.designsystem.SectionHeaderView
+            android:id="@+id/home_sec_reading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            app:sectionAction="My shelf"
+            app:sectionNo="01"
+            app:sectionTitle="Between the Pages" />
+
+        <TextView
+            android:id="@+id/home_reading_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="24dp"
+            android:text="Nothing on the nightstand yet. Pick something from Discover."
+            android:textAppearance="@style/TextAppearance.Shelfy.Body.Small"
+            android:textStyle="italic"
+            android:visibility="gone" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/home_reading_rv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:paddingStart="24dp"
+            android:paddingEnd="12dp" />
+
+        <!-- No. 02 Making the Rounds -->
+        <com.shelfy.app.ui.designsystem.SectionHeaderView
+            android:id="@+id/home_sec_trending"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            app:sectionAction="Discover"
+            app:sectionKicker="This week"
+            app:sectionNo="02"
+            app:sectionTitle="Making the Rounds" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/home_trending_rv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:paddingStart="24dp"
+            android:paddingEnd="8dp" />
+
+        <!-- Quote of the Day -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="40dp"
+            android:clipChildren="false">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_paper_cream"
+                android:padding="6dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card_border"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="20dp"
+                    android:paddingTop="28dp"
+                    android:paddingBottom="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/font_playfair"
+                        android:includeFontPadding="false"
+                        android:text="“"
+                        android:textColor="@color/burgundy_80"
+                        android:textSize="54sp" />
+
+                    <TextView
+                        android:id="@+id/home_qotd_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Display.Quote"
+                        tools:text="A reader lives a thousand lives before he dies." />
+
+                    <TextView
+                        android:id="@+id/home_qotd_author"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:fontFamily="@font/font_ibm_plex_mono"
+                        android:gravity="center"
+                        android:letterSpacing="0.14"
+                        android:textColor="?attr/shelfyTextSecondary"
+                        android:textSize="10.5sp"
+                        tools:text="— GEORGE R. R. MARTIN, A Dance with Dragons" />
+
+                    <LinearLayout
+                        android:id="@+id/home_qotd_save"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:layout_marginTop="14dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="8dp">
+
+                        <ImageView
+                            android:id="@+id/home_qotd_icon"
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_bookmark" />
+
+                        <TextView
+                            android:id="@+id/home_qotd_label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:fontFamily="@font/font_dm_sans"
+                            android:letterSpacing="0.12"
+                            android:text="Keep this quote"
+                            android:textAllCaps="true"
+                            android:textSize="11.5sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|center_horizontal"
+                android:background="?attr/shelfyBackground"
+                android:paddingHorizontal="12dp"
+                android:text="Quote of the Day"
+                android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                android:textColor="@color/gold" />
+        </FrameLayout>
+
+        <!-- No. 03 Notes from the Reading Room -->
+        <com.shelfy.app.ui.designsystem.SectionHeaderView
+            android:id="@+id/home_sec_community"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            app:sectionAction="See all"
+            app:sectionNo="03"
+            app:sectionTitle="Notes from the Reading Room" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/hairline"
+            android:background="?attr/shelfyRule" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/home_activity_rv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/hairline"
+            android:background="?attr/shelfyRule" />
+
+        <!-- No. 04 Pulled From the Shelves -->
+        <com.shelfy.app.ui.designsystem.SectionHeaderView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            app:sectionKicker="For you"
+            app:sectionNo="04"
+            app:sectionTitle="Pulled From the Shelves" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/home_recs_rv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:paddingStart="24dp"
+            android:paddingEnd="12dp" />
+
+        <!-- End of edition -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/hairline"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="40dp"
+            android:background="?attr/shelfyRule" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingVertical="32dp">
+
+            <com.shelfy.app.ui.designsystem.EmblemView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                app:emblemColor="@color/gold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/font_cormorant"
+                android:text="That is all for this edition."
+                android:textColor="?attr/shelfyTextSecondary"
+                android:textSize="16sp"
+                android:textStyle="italic" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

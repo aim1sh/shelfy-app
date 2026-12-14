@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/discover_topbar"
+        layout="@layout/view_top_bar"
+        android:visibility="gone" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="24dp"
+                android:paddingTop="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="The Bookshop · Aisle by aisle"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                    android:textColor="@color/gold" />
+
+                <TextView
+                    android:id="@+id/discover_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Display.PageTitle"
+                    tools:text="Find your next story." />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/discover_search_bar"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_card_border"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="16dp">
+
+                        <ImageView
+                            android:layout_width="19dp"
+                            android:layout_height="19dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_search"
+                            app:tint="?attr/shelfyTextSecondary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:ellipsize="end"
+                            android:fontFamily="@font/font_lora"
+                            android:maxLines="1"
+                            android:text="Titles, authors, or a half-remembered line…"
+                            android:textColor="?attr/shelfyTextSecondary"
+                            android:textSize="15sp"
+                            android:textStyle="italic" />
+                    </LinearLayout>
+
+                    <FrameLayout
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="8dp">
+
+                        <ImageButton
+                            android:id="@+id/discover_filter_btn"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:background="@drawable/bg_card_border"
+                            android:contentDescription="Filter and sort"
+                            android:src="@drawable/ic_sliders"
+                            app:tint="?attr/shelfyTextPrimary" />
+
+                        <View
+                            android:id="@+id/discover_filter_dot"
+                            android:layout_width="10dp"
+                            android:layout_height="10dp"
+                            android:layout_gravity="top|end"
+                            android:background="@drawable/bg_badge_dot"
+                            android:visibility="gone" />
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Genre chips -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:clipToPadding="false"
+                android:paddingHorizontal="24dp"
+                android:scrollbars="none">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/discover_genre_chips"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:singleLine="true" />
+            </HorizontalScrollView>
+
+            <!-- Filtered Grid Section -->
+            <LinearLayout
+                android:id="@+id/discover_filtered_section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:gravity="bottom"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="24dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/discover_filter_meta"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                            tools:text="5 VOLUMES · POPULAR" />
+
+                        <TextView
+                            android:id="@+id/discover_filter_heading"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/font_cormorant"
+                            android:textColor="?attr/shelfyTextPrimary"
+                            android:textSize="28sp"
+                            android:textStyle="bold"
+                            tools:text="Mystery" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/discover_clear_btn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:fontFamily="@font/font_dm_sans"
+                        android:gravity="center"
+                        android:text="Clear"
+                        android:textColor="?attr/shelfyAccent"
+                        android:textSize="12.5sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/discover_grid_rv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingHorizontal="24dp" />
+
+                <com.shelfy.app.ui.designsystem.EmptyStateView
+                    android:id="@+id/discover_empty"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="24dp"
+                    android:visibility="gone"
+                    app:emptyAction="Reset filters"
+                    app:emptyBody="No volumes match these filters. Try widening the era or page length."
+                    app:emptyTitle="An empty aisle." />
+            </LinearLayout>
+
+            <!-- Browse Aisle-by-Aisle Section -->
+            <LinearLayout
+                android:id="@+id/discover_browse_section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Featured Gothic Season Banner -->
+                <FrameLayout
+                    android:id="@+id/discover_featured_banner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="24dp"
+                    android:layout_marginTop="32dp"
+                    android:background="@color/forest"
+                    android:clickable="true"
+                    android:clipChildren="true"
+                    android:focusable="true">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/bg_circle_gold"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/bg_card_border"
+                        android:backgroundTint="@android:color/transparent"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Featured Collection · No. 12"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                            android:textColor="@color/gold" />
+
+                        <TextView
+                            android:layout_width="190dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:fontFamily="@font/font_cormorant"
+                            android:lineSpacingMultiplier="0.98"
+                            android:text="The Gothic Season"
+                            android:textColor="@color/parchment"
+                            android:textSize="32sp"
+                            android:textStyle="bold|italic" />
+
+                        <TextView
+                            android:layout_width="175dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:fontFamily="@font/font_lora"
+                            android:text="Houses with long memories, and the women who walk their halls."
+                            android:textColor="@color/parchment"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:fontFamily="@font/font_dm_sans"
+                            android:letterSpacing="0.14"
+                            android:text="Browse 18 books →"
+                            android:textAllCaps="true"
+                            android:textColor="@color/gold"
+                            android:textSize="11.5sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <!-- Fanned covers -->
+                    <FrameLayout
+                        android:layout_width="150dp"
+                        android:layout_height="150dp"
+                        android:layout_gravity="bottom|end"
+                        android:layout_marginEnd="-12dp"
+                        android:layout_marginBottom="16dp">
+
+                        <com.shelfy.app.ui.designsystem.BookCoverView
+                            android:id="@+id/featured_cover_1"
+                            android:layout_width="70dp"
+                            android:layout_height="105dp"
+                            android:layout_gravity="top|end"
+                            android:layout_marginTop="16dp"
+                            android:layout_marginEnd="78dp"
+                            android:rotation="-10"
+                            app:coverWidth="70dp" />
+
+                        <com.shelfy.app.ui.designsystem.BookCoverView
+                            android:id="@+id/featured_cover_2"
+                            android:layout_width="70dp"
+                            android:layout_height="105dp"
+                            android:layout_gravity="top|end"
+                            android:layout_marginEnd="42dp"
+                            android:rotation="2"
+                            app:coverWidth="70dp" />
+
+                        <com.shelfy.app.ui.designsystem.BookCoverView
+                            android:id="@+id/featured_cover_3"
+                            android:layout_width="74dp"
+                            android:layout_height="111dp"
+                            android:layout_gravity="top|end"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginEnd="8dp"
+                            android:rotation="12"
+                            app:coverWidth="74dp" />
+                    </FrameLayout>
+                </FrameLayout>
+
+                <com.shelfy.app.ui.designsystem.SectionHeaderView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="40dp"
+                    app:sectionKicker="Most shelved"
+                    app:sectionNo="01"
+                    app:sectionTitle="Trending Now" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/discover_trending_rv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipToPadding="false"
+                    android:paddingStart="24dp"
+                    android:paddingEnd="8dp" />
+
+                <com.shelfy.app.ui.designsystem.SectionHeaderView
+                    android:id="@+id/discover_sec_classics"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="36dp"
+                    app:sectionAction="See all"
+                    app:sectionNo="02"
+                    app:sectionTitle="Most-Loved Classics" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/discover_classics_rv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipToPadding="false"
+                    android:paddingStart="24dp"
+                    android:paddingEnd="8dp" />
+
+                <com.shelfy.app.ui.designsystem.SectionHeaderView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="40dp"
+                    app:sectionKicker="Staff picks"
+                    app:sectionNo="03"
+                    app:sectionTitle="Hidden Literary Gems" />
+
+                <LinearLayout
+                    android:id="@+id/discover_gems_list"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="24dp" />
+
+                <com.shelfy.app.ui.designsystem.SectionHeaderView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="40dp"
+                    app:sectionKicker="Fresh off the press"
+                    app:sectionNo="04"
+                    app:sectionTitle="New Releases" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/discover_new_rv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipToPadding="false"
+                    android:paddingStart="24dp"
+                    android:paddingEnd="8dp" />
+
+                <com.shelfy.app.ui.designsystem.SectionHeaderView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="36dp"
+                    app:sectionKicker="Rated 4.3+"
+                    app:sectionNo="05"
+                    app:sectionTitle="Community Favorites" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/discover_favorites_rv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipToPadding="false"
+                    android:paddingStart="24dp"
+                    android:paddingEnd="8dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

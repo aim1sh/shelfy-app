@@ -1,0 +1,10 @@
+{
+  "description": "Discover books, track reading progress, and share reviews with a community of readers while keeping your shelves, notes, and journal in one place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

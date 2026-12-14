@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+@import 'tailwindcss';
+
+/* ---------- Shelfy design tokens ---------- */
+@theme {
+  --color-parchment: #f2e8d5;
+  --color-cream: #e6d8bd;
+  --color-ink: #292721;
+  --color-sepia: #786a57;
+  --color-burgundy: #713b42;
+  --color-forest: #34483b;
+  --color-gold: #a4774f;
+  --color-rule: #d2c2a6;
+  --color-desk: #1f1d19;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-brand: 'Playfair Display', Georgia, serif;
+  --font-body: 'Lora', Georgia, serif;
+  --font-ui: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    background: var(--color-desk);
+    color: var(--color-ink);
+    font-family: var(--font-ui);
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--color-burgundy) 25%, transparent);
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid var(--color-burgundy);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* ---------- Paper & surfaces ---------- */
+.paper {
+  background-color: var(--color-parchment);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .36 0 0 0 0 .24 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.paper-cream {
+  background-color: var(--color-cream);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .32 0 0 0 0 .2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* Ruled journal lines */
+.ruled {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 31px,
+    color-mix(in srgb, var(--color-rule) 85%, transparent) 31px,
+    color-mix(in srgb, var(--color-rule) 85%, transparent) 32px
+  );
+  background-attachment: local;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.snap-x-row {
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 24px;
+}
+.snap-x-row > * {
+  scroll-snap-align: start;
+}
+
+/* Book cover tactile lift */
+.cover-lift {
+  transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.25s ease;
+}
+.cover-lift:hover {
+  transform: translateY(-3px);
+}
+.cover-lift:active {
+  transform: translateY(-4px) scale(0.985);
+}
+
+/* ---------- Motion ---------- */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: perspective(1400px) rotateY(-9deg) translateX(28px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes page-back {
+  from {
+    opacity: 0;
+    transform: translateX(-22px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: none; }
+}
+@keyframes star-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.32) rotate(-8deg); }
+  100% { transform: scale(1); }
+}
+@keyframes bookmark-drop {
+  0% { transform: translateY(-10px) scaleY(0.6); opacity: 0; }
+  60% { transform: translateY(2px) scaleY(1.08); opacity: 1; }
+  100% { transform: none; }
+}
+@keyframes stamp {
+  0% { opacity: 0; transform: scale(1.6) rotate(-14deg); }
+  70% { opacity: 1; transform: scale(0.96) rotate(-6deg); }
+  100% { opacity: 1; transform: scale(1) rotate(-6deg); }
+}
+@keyframes ink-draw {
+  from { stroke-dashoffset: var(--len, 300); }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes tap {
+  0% { transform: scale(1); }
+  50% { transform: scale(0.94); }
+  100% { transform: scale(1); }
+}
+.anim-page-in { animation: page-in 0.42s cubic-bezier(0.2, 0.7, 0.2, 1) both; transform-origin: left center; }
+.anim-page-back { animation: page-back 0.32s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.anim-fade { animation: fade-in 0.35s ease both; }
+.anim-rise { animation: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.anim-sheet { animation: sheet-up 0.38s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.anim-star { animation: star-pop 0.38s ease both; }
+.anim-bookmark { animation: bookmark-drop 0.45s cubic-bezier(0.3, 1.4, 0.5, 1) both; transform-origin: top; }
+.anim-stamp { animation: stamp 0.5s cubic-bezier(0.3, 1.2, 0.5, 1) both; }
+.anim-tap { animation: tap 0.25s ease; }
+.ink-line {
+  transition: width 0.7s cubic-bezier(0.4, 0, 0.1, 1);
+}
+.ink-draw {
+  stroke-dasharray: var(--len, 300);
+  animation: ink-draw 1.6s cubic-bezier(0.5, 0, 0.2, 1) both;
+}

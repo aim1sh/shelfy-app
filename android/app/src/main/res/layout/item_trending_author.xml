@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="96dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="16dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <com.shelfy.app.ui.designsystem.AvatarView
+        android:id="@+id/ta_avatar"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        app:avatarSize="72dp" />
+
+    <TextView
+        android:id="@+id/ta_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/font_cormorant"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.05"
+        android:textColor="?attr/shelfyTextPrimary"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        tools:text="Ursula K. Le Guin" />
+
+    <TextView
+        android:id="@+id/ta_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:fontFamily="@font/font_dm_sans"
+        android:gravity="center"
+        android:textColor="?attr/shelfyTextSecondary"
+        android:textSize="11sp"
+        tools:text="4 books shelved this week" />
+</LinearLayout>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splash_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper"
+    android:clickable="true"
+    android:contentDescription="@string/splash_enter_desc"
+    android:focusable="true">
+
+    <!-- Double inset hairline frame -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="40dp"
+        android:background="@drawable/bg_double_frame" />
+
+    <TextView
+        android:id="@+id/splash_vol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="44dp"
+        android:text="@string/splash_vol"
+        android:textAppearance="@style/TextAppearance.Shelfy.Label"
+        android:textSize="9.5sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp">
+
+        <com.shelfy.app.ui.designsystem.EmblemView
+            android:id="@+id/splash_emblem"
+            android:layout_width="118dp"
+            android:layout_height="118dp"
+            app:emblemColor="@color/burgundy"
+            app:stamp="true" />
+
+        <com.shelfy.app.ui.designsystem.WordmarkView
+            android:id="@+id/splash_wordmark"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:textSize="@dimen/text_wordmark_splash" />
+
+        <com.shelfy.app.ui.designsystem.FleuronView
+            android:id="@+id/splash_fleuron"
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/splash_tagline"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/font_cormorant"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.15"
+            android:text="@string/splash_tagline"
+            android:textColor="?attr/shelfyTextSecondary"
+            android:textSize="21sp"
+            android:textStyle="italic" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/splash_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="64dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/splash_dot_1"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginHorizontal="3dp"
+                android:background="@drawable/bg_circle_gold" />
+
+            <View
+                android:id="@+id/splash_dot_2"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginHorizontal="3dp"
+                android:background="@drawable/bg_circle_gold" />
+
+            <View
+                android:id="@+id/splash_dot_3"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginHorizontal="3dp"
+                android:background="@drawable/bg_circle_gold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/splash_loading"
+            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+            android:textSize="9.5sp" />
+    </LinearLayout>
+</FrameLayout>

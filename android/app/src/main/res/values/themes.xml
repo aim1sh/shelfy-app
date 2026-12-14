@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Shelfy" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/burgundy</item>
+        <item name="colorOnPrimary">@color/parchment</item>
+        <item name="colorSecondary">@color/forest</item>
+        <item name="colorOnSecondary">@color/parchment</item>
+        <item name="android:colorBackground">@color/parchment</item>
+        <item name="colorSurface">@color/parchment</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorControlHighlight">@color/ink_08</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Shelfy.BottomSheetDialog</item>
+
+        <item name="shelfyBackground">@color/parchment</item>
+        <item name="shelfyBackgroundTranslucent">@color/parchment_95</item>
+        <item name="shelfySurface">@color/cream</item>
+        <item name="shelfySurfaceMuted">@color/cream_60</item>
+        <item name="shelfyTextPrimary">@color/ink</item>
+        <item name="shelfyTextSecondary">@color/sepia</item>
+        <item name="shelfyAccent">@color/burgundy</item>
+        <item name="shelfyAccentPressed">@color/burgundy_pressed</item>
+        <item name="shelfyForest">@color/forest</item>
+        <item name="shelfyGold">@color/gold</item>
+        <item name="shelfyRule">@color/rule</item>
+        <item name="shelfyRipple">@color/ink_08</item>
+        <item name="shelfyIsDark">false</item>
+    </style>
+
+    <style name="Theme.Shelfy.Antique" parent="Theme.Shelfy">
+        <item name="android:colorBackground">@color/cream</item>
+        <item name="colorSurface">@color/cream</item>
+        <item name="shelfyBackground">@color/cream</item>
+        <item name="shelfyBackgroundTranslucent">@color/cream_70</item>
+        <item name="shelfySurface">@color/parchment</item>
+    </style>
+
+    <style name="Theme.Shelfy.Lamplight" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/lamplight_accent</item>
+        <item name="colorOnPrimary">@color/lamplight_text</item>
+        <item name="colorSecondary">@color/lamplight_forest</item>
+        <item name="colorOnSecondary">@color/lamplight_text</item>
+        <item name="android:colorBackground">@color/lamplight_bg</item>
+        <item name="colorSurface">@color/lamplight_surface</item>
+        <item name="colorOnSurface">@color/lamplight_text</item>
+        <item name="colorControlHighlight">@color/parchment_60</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Shelfy.BottomSheetDialog</item>
+
+        <item name="shelfyBackground">@color/lamplight_bg</item>
+        <item name="shelfyBackgroundTranslucent">@color/lamplight_bg_95</item>
+        <item name="shelfySurface">@color/lamplight_surface</item>
+        <item name="shelfySurfaceMuted">@color/lamplight_surface_60</item>
+        <item name="shelfyTextPrimary">@color/lamplight_text</item>
+        <item name="shelfyTextSecondary">@color/lamplight_text_secondary</item>
+        <item name="shelfyAccent">@color/lamplight_accent</item>
+        <item name="shelfyAccentPressed">@color/burgundy</item>
+        <item name="shelfyForest">@color/lamplight_forest</item>
+        <item name="shelfyGold">@color/gold</item>
+        <item name="shelfyRule">@color/lamplight_rule</item>
+        <item name="shelfyRipple">@color/ink_08</item>
+        <item name="shelfyIsDark">true</item>
+    </style>
+
+    <style name="Theme.Shelfy.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/parchment</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Shelfy</item>
+    </style>
+</resources>

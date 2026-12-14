@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="280dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/bg_paper_cream"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_playfair"
+        android:includeFontPadding="false"
+        android:text="“"
+        android:textColor="@color/burgundy_80"
+        android:textSize="40sp" />
+
+    <TextView
+        android:id="@+id/quote_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_cormorant"
+        android:lineSpacingMultiplier="1.15"
+        android:textColor="?attr/shelfyTextPrimary"
+        android:textSize="19sp"
+        android:textStyle="italic"
+        tools:text="The evening's the best part of the day." />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/quote_highlights"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+            android:textSize="9.5sp"
+            tools:text="Highlighted by 1.2k" />
+
+        <ImageButton
+            android:id="@+id/quote_bookmark_btn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Save quote"
+            android:src="@drawable/ic_bookmark"
+            app:tint="?attr/shelfyTextSecondary" />
+    </LinearLayout>
+</LinearLayout>

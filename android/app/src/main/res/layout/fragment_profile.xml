@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/prof_topbar"
+        layout="@layout/view_top_bar"
+        android:visibility="gone" />
+
+    <!-- Own profile header bar -->
+    <LinearLayout
+        android:id="@+id/prof_own_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="8dp"
+            android:text="Profile"
+            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+            android:textColor="@color/gold" />
+
+        <ImageButton
+            android:id="@+id/prof_settings_btn"
+            android:layout_width="@dimen/hit_target"
+            android:layout_height="@dimen/hit_target"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Settings"
+            android:src="@drawable/ic_gear"
+            app:tint="?attr/shelfyTextPrimary" />
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="40dp">
+
+            <!-- Portrait header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="24dp"
+                android:paddingTop="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/font_cormorant"
+                    android:text="A Reader's Portrait."
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="30sp"
+                    android:textStyle="bold|italic" />
+
+                <FrameLayout
+                    android:layout_width="112dp"
+                    android:layout_height="132dp"
+                    android:layout_marginTop="24dp"
+                    android:background="@drawable/bg_oval_cameo">
+
+                    <com.shelfy.app.ui.designsystem.AvatarView
+                        android:id="@+id/prof_avatar"
+                        android:layout_width="88dp"
+                        android:layout_height="88dp"
+                        android:layout_gravity="center"
+                        app:avatarSize="88dp" />
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/prof_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="@font/font_playfair"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="26sp"
+                    tools:text="Eleanor Marsh" />
+
+                <TextView
+                    android:id="@+id/prof_handle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/font_ibm_plex_mono"
+                    android:textColor="?attr/shelfyTextSecondary"
+                    android:textSize="11.5sp"
+                    tools:text="@eleanor.reads" />
+
+                <TextView
+                    android:id="@+id/prof_bio"
+                    android:layout_width="300dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:fontFamily="@font/font_lora"
+                    android:gravity="center"
+                    android:lineSpacingMultiplier="1.5"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="14.5sp"
+                    android:textStyle="italic"
+                    tools:text="Reader of long Victorian novels and short Sunday poems." />
+
+                <TextView
+                    android:id="@+id/prof_location"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                    tools:text="EDINBURGH · READER SINCE 2021" />
+
+                <!-- Stats strip -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/hairline"
+                    android:layout_marginTop="20dp"
+                    android:background="?attr/shelfyRule" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="12dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/prof_stat_books"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Brand.Number"
+                            android:textSize="22sp"
+                            tools:text="130" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Books"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                            android:textSize="9.5sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="@dimen/hairline"
+                        android:layout_height="match_parent"
+                        android:background="?attr/shelfyRule" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/prof_stat_followers"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Brand.Number"
+                            android:textSize="22sp"
+                            tools:text="348" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Followers"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                            android:textSize="9.5sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="@dimen/hairline"
+                        android:layout_height="match_parent"
+                        android:background="?attr/shelfyRule" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/prof_stat_following"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Brand.Number"
+                            android:textSize="22sp"
+                            tools:text="212" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Following"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                            android:textSize="9.5sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/hairline"
+                    android:background="?attr/shelfyRule" />
+
+                <!-- Actions -->
+                <LinearLayout
+                    android:id="@+id/prof_own_actions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/prof_edit_btn"
+                        style="@style/Widget.Shelfy.Button.Outline"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/btn_md"
+                        android:layout_weight="1"
+                        android:text="Edit profile"
+                        app:icon="@drawable/ic_pen" />
+
+                    <ImageButton
+                        android:id="@+id/prof_share_btn"
+                        android:layout_width="48dp"
+                        android:layout_height="@dimen/btn_md"
+                        android:layout_marginStart="8dp"
+                        android:background="?attr/shelfySurface"
+                        android:contentDescription="Share profile"
+                        android:src="@drawable/ic_share"
+                        app:tint="?attr/shelfyTextPrimary" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/prof_follow_btn"
+                    style="@style/Widget.Shelfy.Button.Forest"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/btn_md"
+                    android:layout_marginTop="16dp"
+                    android:text="Follow"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Favorite genres & authors -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Favorite genres"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Label" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/prof_genres_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Favorite authors"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Label" />
+
+                <TextView
+                    android:id="@+id/prof_authors"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:fontFamily="@font/font_cormorant"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="19sp"
+                    android:textStyle="italic"
+                    tools:text="George Eliot · Kazuo Ishiguro · Ursula K. Le Guin" />
+            </LinearLayout>
+
+            <!-- No. 01 Four Favorites -->
+            <com.shelfy.app.ui.designsystem.SectionHeaderView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                app:sectionNo="01"
+                app:sectionTitle="Four Favorites" />
+
+            <LinearLayout
+                android:id="@+id/prof_favorites_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingHorizontal="24dp" />
+
+            <!-- No. 02 Reading Statistics -->
+            <com.shelfy.app.ui.designsystem.SectionHeaderView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                app:sectionKicker="2025"
+                app:sectionNo="02"
+                app:sectionTitle="Reading Statistics" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="24dp"
+                android:background="@drawable/bg_card_border"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/font_ibm_plex_mono"
+                            android:text="34"
+                            android:textColor="?attr/shelfyTextPrimary"
+                            android:textSize="18sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Books"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                            android:textSize="9sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="@dimen/hairline"
+                        android:layout_height="match_parent"
+                        android:background="?attr/shelfyRule" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/font_ibm_plex_mono"
+                            android:text="11,208"
+                            android:textColor="?attr/shelfyTextPrimary"
+                            android:textSize="18sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Pages"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                            android:textSize="9sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="@dimen/hairline"
+                        android:layout_height="match_parent"
+                        android:background="?attr/shelfyRule" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/font_ibm_plex_mono"
+                            android:text="4.1"
+                            android:textColor="?attr/shelfyTextPrimary"
+                            android:textSize="18sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Avg ★"
+                            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                            android:textSize="9sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/hairline"
+                    android:background="?attr/shelfyRule" />
+
+                <!-- 12-month bar chart -->
+                <LinearLayout
+                    android:id="@+id/prof_chart_row"
+                    android:layout_width="match_parent"
+                    android:layout_height="92dp"
+                    android:gravity="bottom"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="16dp"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="8dp" />
+            </LinearLayout>
+
+            <!-- No. 03 Recently Reviewed -->
+            <com.shelfy.app.ui.designsystem.SectionHeaderView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                app:sectionNo="03"
+                app:sectionTitle="Recently Reviewed" />
+
+            <LinearLayout
+                android:id="@+id/prof_reviewed_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <!-- No. 04 Public Reading Lists -->
+            <com.shelfy.app.ui.designsystem.SectionHeaderView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                app:sectionNo="04"
+                app:sectionTitle="Public Reading Lists" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipToPadding="false"
+                android:paddingHorizontal="24dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/prof_lists_row"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <!-- No. 05 Recent Activity -->
+            <com.shelfy.app.ui.designsystem.SectionHeaderView
+                android:id="@+id/prof_sec_activity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                app:sectionNo="05"
+                app:sectionTitle="Recent Activity" />
+
+            <LinearLayout
+                android:id="@+id/prof_own_activity_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="24dp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/prof_other_activity_rv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:visibility="gone" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

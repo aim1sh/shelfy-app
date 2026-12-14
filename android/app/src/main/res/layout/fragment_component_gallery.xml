@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/cg_topbar"
+        layout="@layout/view_top_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/cg_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <com.shelfy.app.ui.designsystem.WordmarkView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="36sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.shelfy.app.ui.designsystem.EmblemView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    app:stamp="false" />
+
+                <com.shelfy.app.ui.designsystem.EmblemView
+                    android:layout_width="96dp"
+                    android:layout_height="96dp"
+                    android:layout_marginStart="20dp"
+                    app:stamp="true" />
+            </LinearLayout>
+
+            <com.shelfy.app.ui.designsystem.FleuronView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="20dp" />
+
+            <com.shelfy.app.ui.designsystem.SectionHeaderView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:sectionAction="Action"
+                app:sectionKicker="Kicker"
+                app:sectionNo="01"
+                app:sectionTitle="All 10 Book Cover Patterns" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/cg_covers_row"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <com.shelfy.app.ui.designsystem.StarsView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                app:starSize="18dp"
+                app:starValue="4.5" />
+
+            <com.shelfy.app.ui.designsystem.StarInputView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:starInputValue="3.5" />
+
+            <com.shelfy.app.ui.designsystem.InkProgressView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:inkProgress="0.68" />
+
+            <com.shelfy.app.ui.designsystem.BookmarkTrackView
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="16dp" />
+
+            <com.shelfy.app.ui.designsystem.AvatarView
+                android:id="@+id/cg_avatar"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                app:avatarSize="56dp" />
+
+            <com.shelfy.app.ui.designsystem.ShelfySwitch
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" />
+
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.Shelfy.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/btn_md"
+                android:layout_marginTop="16dp"
+                android:text="Primary Button" />
+
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.Shelfy.Button.Forest"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/btn_md"
+                android:layout_marginTop="8dp"
+                android:text="Forest Button" />
+
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.Shelfy.Button.Outline"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/btn_md"
+                android:layout_marginTop="8dp"
+                android:text="Outline Button" />
+
+            <com.shelfy.app.ui.designsystem.EmptyStateView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                app:emptyAction="Explore"
+                app:emptyBody="All design system components rendered in Java + XML."
+                app:emptyTitle="Component Gallery" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

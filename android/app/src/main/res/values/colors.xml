@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Shelfy palette (never pure white or pure black) -->
+    <color name="parchment">#F2E8D5</color>
+    <color name="parchment_95">#F2F2E8D5</color>
+    <color name="parchment_92">#EBF2E8D5</color>
+    <color name="parchment_70">#B3F2E8D5</color>
+    <color name="parchment_60">#99F2E8D5</color>
+
+    <color name="cream">#E6D8BD</color>
+    <color name="cream_70">#B3E6D8BD</color>
+    <color name="cream_60">#99E6D8BD</color>
+    <color name="cream_50">#80E6D8BD</color>
+    <color name="cream_40">#66E6D8BD</color>
+
+    <color name="ink">#292721</color>
+    <color name="ink_90">#E6292721</color>
+    <color name="ink_85">#D9292721</color>
+    <color name="ink_80">#CC292721</color>
+    <color name="ink_70">#B3292721</color>
+    <color name="ink_50">#80292721</color>
+    <color name="ink_45">#73292721</color>
+    <color name="ink_40">#66292721</color>
+    <color name="ink_30">#4D292721</color>
+    <color name="ink_08">#14292721</color>
+
+    <color name="sepia">#786A57</color>
+    <color name="sepia_70">#B3786A57</color>
+    <color name="sepia_60">#99786A57</color>
+    <color name="sepia_45">#73786A57</color>
+
+    <color name="burgundy">#713B42</color>
+    <color name="burgundy_pressed">#5F3037</color>
+    <color name="burgundy_80">#CC713B42</color>
+    <color name="burgundy_50">#80713B42</color>
+    <color name="burgundy_40">#66713B42</color>
+    <color name="burgundy_30">#4D713B42</color>
+    <color name="burgundy_15">#26713B42</color>
+    <color name="burgundy_10">#1A713B42</color>
+
+    <color name="forest">#34483B</color>
+    <color name="forest_pressed">#2A3B30</color>
+    <color name="forest_75">#BF34483B</color>
+    <color name="forest_10">#1A34483B</color>
+
+    <color name="gold">#A4774F</color>
+    <color name="gold_60">#99A4774F</color>
+    <color name="gold_50">#80A4774F</color>
+    <color name="gold_40">#66A4774F</color>
+    <color name="gold_30">#4DA4774F</color>
+
+    <color name="rule">#D2C2A6</color>
+    <color name="rule_85">#D9D2C2A6</color>
+    <color name="rule_70">#B3D2C2A6</color>
+    <color name="rule_60">#99D2C2A6</color>
+
+    <color name="star_empty_gold">#C9B48F</color>
+    <color name="star_empty_burgundy">#B9A383</color>
+
+    <!-- Plank gradient -->
+    <color name="plank_top">#B48A62</color>
+    <color name="plank_bottom">#8A6443</color>
+    <color name="plank_highlight">#D3AC82</color>
+
+    <!-- Page block stripes -->
+    <color name="page_stripe_light">#EFE3CC</color>
+    <color name="page_stripe_dark">#E2D3B6</color>
+
+    <!-- Lamplight dark theme tokens -->
+    <color name="lamplight_bg">#292721</color>
+    <color name="lamplight_bg_95">#F2292721</color>
+    <color name="lamplight_surface">#333029</color>
+    <color name="lamplight_surface_60">#99333029</color>
+    <color name="lamplight_text">#F2E8D5</color>
+    <color name="lamplight_text_secondary">#B8AA93</color>
+    <color name="lamplight_rule">#4D463B</color>
+    <color name="lamplight_accent">#B85E67</color>
+    <color name="lamplight_forest">#4E6B58</color>
+
+    <!-- Genre tile colors -->
+    <color name="genre_fiction">#34483B</color>
+    <color name="genre_mystery">#292721</color>
+    <color name="genre_fantasy">#3F5A63</color>
+    <color name="genre_poetry">#A4774F</color>
+    <color name="genre_philosophy">#713B42</color>
+    <color name="genre_horror">#1F2A24</color>
+
+    <!-- Google mark muted colors -->
+    <color name="google_red">#C9584F</color>
+    <color name="google_blue">#4F6E9B</color>
+    <color name="google_yellow">#C9A24F</color>
+    <color name="google_green">#4E7A5A</color>
+</resources>

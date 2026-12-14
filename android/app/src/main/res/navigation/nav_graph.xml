@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.shelfy.app.ui.screens.intro.SplashFragment"
+        android:label="Splash" />
+
+    <fragment
+        android:id="@+id/onboardingFragment"
+        android:name="com.shelfy.app.ui.screens.intro.OnboardingFragment"
+        android:label="Onboarding" />
+
+    <fragment
+        android:id="@+id/authFragment"
+        android:name="com.shelfy.app.ui.screens.intro.AuthFragment"
+        android:label="Auth" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.shelfy.app.ui.screens.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/discoverFragment"
+        android:name="com.shelfy.app.ui.screens.discover.DiscoverFragment"
+        android:label="Discover">
+        <argument
+            android:name="genre"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/shelfFragment"
+        android:name="com.shelfy.app.ui.screens.shelf.ShelfFragment"
+        android:label="My Shelf" />
+
+    <fragment
+        android:id="@+id/journalFragment"
+        android:name="com.shelfy.app.ui.screens.journal.JournalFragment"
+        android:label="Journal" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.shelfy.app.ui.screens.social.ProfileFragment"
+        android:label="Profile">
+        <argument
+            android:name="readerId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.shelfy.app.ui.screens.discover.SearchFragment"
+        android:label="Search">
+        <argument
+            android:name="query"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookDetailsFragment"
+        android:name="com.shelfy.app.ui.screens.book.BookDetailsFragment"
+        android:label="Book Details">
+        <argument
+            android:name="bookId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reviewFragment"
+        android:name="com.shelfy.app.ui.screens.book.ReviewFragment"
+        android:label="Rate &amp; Review">
+        <argument
+            android:name="bookId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/progressFragment"
+        android:name="com.shelfy.app.ui.screens.book.ProgressFragment"
+        android:label="Reading Progress">
+        <argument
+            android:name="bookId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/entryEditorFragment"
+        android:name="com.shelfy.app.ui.screens.journal.EntryEditorFragment"
+        android:label="Entry Editor">
+        <argument
+            android:name="entryId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+        <argument
+            android:name="bookId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/communityFragment"
+        android:name="com.shelfy.app.ui.screens.social.CommunityFragment"
+        android:label="Community" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.shelfy.app.ui.screens.social.NotificationsFragment"
+        android:label="Notifications" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.shelfy.app.ui.screens.social.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.shelfy.app.ui.screens.social.EditProfileFragment"
+        android:label="Edit Profile" />
+
+    <fragment
+        android:id="@+id/componentGalleryFragment"
+        android:name="com.shelfy.app.ui.designsystem.ComponentGalleryFragment"
+        android:label="Component Gallery" />
+</navigation>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 8pt grid & Tailwind conversion (n * 4dp) -->
+    <dimen name="space_1">4dp</dimen>
+    <dimen name="space_1_5">6dp</dimen>
+    <dimen name="space_2">8dp</dimen>
+    <dimen name="space_2_5">10dp</dimen>
+    <dimen name="space_3">12dp</dimen>
+    <dimen name="space_3_5">14dp</dimen>
+    <dimen name="space_4">16dp</dimen>
+    <dimen name="space_5">20dp</dimen>
+    <dimen name="space_6">24dp</dimen>
+    <dimen name="space_7">28dp</dimen>
+    <dimen name="space_8">32dp</dimen>
+    <dimen name="space_9">36dp</dimen>
+    <dimen name="space_10">40dp</dimen>
+    <dimen name="space_11">44dp</dimen>
+    <dimen name="space_12">48dp</dimen>
+    <dimen name="space_14">56dp</dimen>
+
+    <dimen name="screen_pad_h">24dp</dimen>
+    <dimen name="section_gap">40dp</dimen>
+    <dimen name="section_gap_sm">36dp</dimen>
+
+    <!-- Corner radii -->
+    <dimen name="radius_control">3dp</dimen>
+    <dimen name="radius_cover_left">1dp</dimen>
+    <dimen name="radius_cover_right">3dp</dimen>
+    <dimen name="radius_sheet_top">18dp</dimen>
+    <dimen name="radius_tab">6dp</dimen>
+    <dimen name="radius_pill">999dp</dimen>
+
+    <!-- Borders & strokes -->
+    <dimen name="hairline">1dp</dimen>
+    <dimen name="stroke_icon">1.5dp</dimen>
+
+    <!-- Control heights & hit targets -->
+    <dimen name="hit_target">48dp</dimen>
+    <dimen name="btn_sm">36dp</dimen>
+    <dimen name="btn_md">44dp</dimen>
+    <dimen name="btn_lg">52dp</dimen>
+    <dimen name="chip_height">36dp</dimen>
+    <dimen name="topbar_height">56dp</dimen>
+    <dimen name="tabbar_height">64dp</dimen>
+
+    <!-- Cover & component sizes -->
+    <dimen name="cover_carousel_w">112dp</dimen>
+    <dimen name="cover_carousel_sm_w">104dp</dimen>
+    <dimen name="cover_hero_w">170dp</dimen>
+    <dimen name="cover_progress_w">132dp</dimen>
+    <dimen name="cover_reading_card_w">78dp</dimen>
+    <dimen name="cover_rec_card_w">64dp</dimen>
+    <dimen name="cover_activity_w">70dp</dimen>
+    <dimen name="cover_activity_compact_w">58dp</dimen>
+    <dimen name="cover_search_w">52dp</dimen>
+    <dimen name="cover_list_w">48dp</dimen>
+
+    <!-- Ruled paper line height -->
+    <dimen name="ruled_line_height">32dp</dimen>
+    <dimen name="ruled_text_line_height">32sp</dimen>
+
+    <!-- Typography sizes -->
+    <dimen name="text_page_title">40sp</dimen>
+    <dimen name="text_onboarding_title">38sp</dimen>
+    <dimen name="text_auth_title">34sp</dimen>
+    <dimen name="text_section_title">27sp</dimen>
+    <dimen name="text_sheet_title">24sp</dimen>
+    <dimen name="text_card_title">21sp</dimen>
+    <dimen name="text_quote">22sp</dimen>
+    <dimen name="text_body_lg">16.5sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_body_sm">14sp</dimen>
+    <dimen name="text_ui">14.5sp</dimen>
+    <dimen name="text_ui_sm">12.5sp</dimen>
+    <dimen name="text_label">10.5sp</dimen>
+    <dimen name="text_label_sm">9.5sp</dimen>
+    <dimen name="text_tab_label">10.5sp</dimen>
+    <dimen name="text_wordmark_splash">64sp</dimen>
+    <dimen name="text_progress_pct">64sp</dimen>
+</resources>

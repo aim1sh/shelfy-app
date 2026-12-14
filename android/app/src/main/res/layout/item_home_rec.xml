@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="260dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/bg_card_border"
+    android:clickable="true"
+    android:elevation="2dp"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp">
+
+            <TextView
+                android:id="@+id/rec_why"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                android:textColor="?attr/shelfyAccent"
+                android:textSize="9.5sp"
+                tools:text="Because you loved Stoner" />
+
+            <TextView
+                android:id="@+id/rec_year"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/font_ibm_plex_mono"
+                android:textColor="?attr/shelfyTextSecondary"
+                android:textSize="9.5sp"
+                tools:text="1992" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/burgundy_40" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <com.shelfy.app.ui.designsystem.BookCoverView
+                android:id="@+id/rec_cover"
+                android:layout_width="64dp"
+                android:layout_height="96dp"
+                app:coverWidth="64dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/rec_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/font_cormorant"
+                    android:lineSpacingMultiplier="1.05"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    tools:text="The Secret History" />
+
+                <TextView
+                    android:id="@+id/rec_author"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/font_lora"
+                    android:textColor="?attr/shelfyTextSecondary"
+                    android:textSize="12.5sp"
+                    android:textStyle="italic"
+                    tools:text="Donna Tartt" />
+
+                <com.shelfy.app.ui.designsystem.StarsView
+                    android:id="@+id/rec_stars"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" />
+
+                <TextView
+                    android:id="@+id/rec_blurb"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/font_lora"
+                    android:maxLines="2"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="12sp"
+                    tools:text="A circle of classics students at a Vermont college." />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Punched-hole circle -->
+    <View
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_circle_rule" />
+</FrameLayout>

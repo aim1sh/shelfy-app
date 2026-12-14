@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/shelf_ex_libris"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                        android:textColor="@color/gold"
+                        tools:text="Ex Libris · Eleanor Marsh" />
+
+                    <TextView
+                        android:id="@+id/shelf_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Display.PageTitle"
+                        tools:text="My Little Library." />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/shelf_add_btn"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/bg_circle_burgundy"
+                    android:contentDescription="Add a book"
+                    android:elevation="4dp"
+                    android:src="@drawable/ic_plus"
+                    app:tint="@color/parchment" />
+            </LinearLayout>
+
+            <!-- Ledger stats -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_paper_cream"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="12dp">
+
+                    <TextView
+                        android:id="@+id/shelf_stat_read"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Brand.Number"
+                        tools:text="10" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Read"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                        android:textSize="9sp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="@dimen/hairline"
+                    android:layout_height="match_parent"
+                    android:background="?attr/shelfyRule" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="12dp">
+
+                    <TextView
+                        android:id="@+id/shelf_stat_reading"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Brand.Number"
+                        tools:text="3" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Reading"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                        android:textSize="9sp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="@dimen/hairline"
+                    android:layout_height="match_parent"
+                    android:background="?attr/shelfyRule" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="12dp">
+
+                    <TextView
+                        android:id="@+id/shelf_stat_year"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Brand.Number"
+                        android:text="34" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="This year"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                        android:textSize="9sp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="@dimen/hairline"
+                    android:layout_height="match_parent"
+                    android:background="?attr/shelfyRule" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingVertical="12dp">
+
+                    <TextView
+                        android:id="@+id/shelf_stat_avg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Brand.Number"
+                        tools:text="4.1" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Avg ★"
+                        android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                        android:textSize="9sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Yearly goal -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2025 goal"
+                    android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                    android:textSize="10sp" />
+
+                <com.shelfy.app.ui.designsystem.InkProgressView
+                    android:id="@+id/shelf_goal_progress"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="12dp"
+                    android:layout_weight="1"
+                    app:inkThickness="2dp" />
+
+                <TextView
+                    android:id="@+id/shelf_goal_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/font_ibm_plex_mono"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="10.5sp"
+                    tools:text="34 / 52" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Index-card shelf tabs -->
+        <LinearLayout
+            android:id="@+id/shelf_tabs_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:clipChildren="false"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/ink_70" />
+
+        <!-- Toolbar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="8dp">
+
+            <LinearLayout
+                android:id="@+id/shelf_sort_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_sort"
+                    app:tint="?attr/shelfyTextSecondary" />
+
+                <TextView
+                    android:id="@+id/shelf_sort_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:fontFamily="@font/font_dm_sans"
+                    android:text="Recently added"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="12.5sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/shelf_search_box"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_search"
+                    app:tint="?attr/shelfyTextSecondary" />
+
+                <EditText
+                    android:id="@+id/shelf_search_input"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:fontFamily="@font/font_lora"
+                    android:hint="Search shelf"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="15sp" />
+
+                <ImageButton
+                    android:id="@+id/shelf_search_close"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Close search"
+                    android:src="@drawable/ic_x"
+                    app:tint="?attr/shelfyTextSecondary" />
+            </LinearLayout>
+
+            <View
+                android:id="@+id/shelf_toolbar_spacer"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <ImageButton
+                android:id="@+id/shelf_search_open"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Search within shelf"
+                android:src="@drawable/ic_search"
+                app:tint="?attr/shelfyTextPrimary" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_border"
+                android:orientation="horizontal"
+                android:padding="2dp">
+
+                <ImageButton
+                    android:id="@+id/shelf_view_grid"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:contentDescription="Grid view"
+                    android:src="@drawable/ic_grid" />
+
+                <ImageButton
+                    android:id="@+id/shelf_view_list"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:contentDescription="List view"
+                    android:src="@drawable/ic_list" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Content -->
+        <FrameLayout
+            android:id="@+id/shelf_content_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/shelf_rv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+            <com.shelfy.app.ui.designsystem.EmptyStateView
+                android:id="@+id/shelf_empty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="24dp"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/shelf_update_progress_btn"
+            style="@style/Widget.Shelfy.Button.Outline"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_md"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="16dp"
+            android:text="Update progress"
+            android:visibility="gone"
+            app:icon="@drawable/ic_bookmark" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

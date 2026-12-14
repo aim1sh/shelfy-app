@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="168dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp"
+    android:background="@drawable/bg_paper_cream"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <com.shelfy.app.ui.designsystem.AvatarView
+        android:id="@+id/rc_avatar"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        app:avatarSize="56dp" />
+
+    <TextView
+        android:id="@+id/rc_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/font_cormorant"
+        android:gravity="center"
+        android:textColor="?attr/shelfyTextPrimary"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        tools:text="Harriet Blume" />
+
+    <TextView
+        android:id="@+id/rc_handle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font_ibm_plex_mono"
+        android:gravity="center"
+        android:textColor="?attr/shelfyTextSecondary"
+        android:textSize="10.5sp"
+        tools:text="@inkandoak" />
+
+    <TextView
+        android:id="@+id/rc_bio"
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:layout_marginTop="8dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/font_lora"
+        android:gravity="center"
+        android:maxLines="2"
+        android:textColor="?attr/shelfyTextPrimary"
+        android:textSize="12sp"
+        android:textStyle="italic"
+        tools:text="Rare-book dealer. Ask me about first editions." />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/rc_follow_btn"
+        style="@style/Widget.Shelfy.Button.Forest"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:layout_marginTop="12dp"
+        android:minHeight="36dp"
+        android:text="Follow"
+        android:textSize="11sp" />
+</LinearLayout>

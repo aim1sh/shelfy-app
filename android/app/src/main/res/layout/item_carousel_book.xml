@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="16dp"
+    android:orientation="vertical">
+
+    <com.shelfy.app.ui.designsystem.BookCoverView
+        android:id="@+id/carousel_cover"
+        android:layout_width="112dp"
+        android:layout_height="168dp" />
+
+    <LinearLayout
+        android:id="@+id/carousel_meta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/carousel_rank"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+            android:textColor="@color/gold"
+            android:visibility="gone"
+            tools:text="01"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/carousel_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/font_cormorant"
+            android:lineSpacingMultiplier="1.05"
+            android:maxLines="2"
+            android:textColor="?attr/shelfyTextPrimary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="The Remains of the Day" />
+
+        <TextView
+            android:id="@+id/carousel_author"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/font_lora"
+            android:maxLines="1"
+            android:textColor="?attr/shelfyTextSecondary"
+            android:textSize="12.5sp"
+            android:textStyle="italic"
+            tools:text="Kazuo Ishiguro" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.shelfy.app.ui.designsystem.StarsView
+                android:id="@+id/carousel_stars"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/carousel_rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:fontFamily="@font/font_ibm_plex_mono"
+                android:textColor="?attr/shelfyTextSecondary"
+                android:textSize="10.5sp"
+                tools:text="4.2" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

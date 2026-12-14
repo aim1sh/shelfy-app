@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_paper"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/topbar_height"
+        android:background="?attr/shelfyBackgroundTranslucent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/ee_cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:fontFamily="@font/font_dm_sans"
+            android:gravity="center"
+            android:paddingHorizontal="8dp"
+            android:text="Cancel"
+            android:textColor="?attr/shelfyTextSecondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/ee_header_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="New entry"
+            android:textAppearance="@style/TextAppearance.Shelfy.Label"
+            android:textColor="?attr/shelfyTextPrimary" />
+
+        <TextView
+            android:id="@+id/ee_save_draft_top"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:fontFamily="@font/font_dm_sans"
+            android:gravity="center"
+            android:paddingHorizontal="8dp"
+            android:text="Save draft"
+            android:textColor="?attr/shelfyAccent"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/hairline"
+        android:background="?attr/shelfyRule" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="24dp">
+
+            <!-- Date & Book pills -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/ee_date_pill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_card_border"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_calendar"
+                        app:tint="?attr/shelfyTextSecondary" />
+
+                    <TextView
+                        android:id="@+id/ee_date_pill_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/font_ibm_plex_mono"
+                        android:textColor="?attr/shelfyTextPrimary"
+                        android:textSize="11.5sp"
+                        tools:text="2025-03-12" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ee_book_pill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_dashed_border"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <ImageView
+                        android:id="@+id/ee_book_icon"
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_book"
+                        app:tint="?attr/shelfyTextSecondary" />
+
+                    <TextView
+                        android:id="@+id/ee_book_pill_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/font_dm_sans"
+                        android:maxLines="1"
+                        android:maxWidth="150dp"
+                        android:text="Attach a book"
+                        android:textColor="?attr/shelfyTextSecondary"
+                        android:textSize="12.5sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/ee_title_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@null"
+                android:fontFamily="@font/font_cormorant"
+                android:hint="Untitled entry"
+                android:inputType="textCapSentences"
+                android:textColor="?attr/shelfyTextPrimary"
+                android:textColorHint="@color/sepia_45"
+                android:textSize="32sp"
+                android:textStyle="bold|italic" />
+
+            <TextView
+                android:id="@+id/ee_full_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textAppearance="@style/TextAppearance.Shelfy.Label"
+                tools:text="Wednesday, 12 March 2025" />
+
+            <com.shelfy.app.ui.designsystem.RuledEditText
+                android:id="@+id/ee_body_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@null"
+                android:gravity="top|start"
+                android:hint="Dear diary, today I read…"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minHeight="280dp"
+                android:textAppearance="@style/TextAppearance.Shelfy.Body.Ruled"
+                android:textColorHint="@color/sepia_60" />
+
+            <!-- Tags -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Tags"
+                android:textAppearance="@style/TextAppearance.Shelfy.Label" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/ee_tags_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_dashed_border"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="12dp">
+
+                <ImageView
+                    android:layout_width="13dp"
+                    android:layout_height="13dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_tag"
+                    app:tint="?attr/shelfyTextSecondary" />
+
+                <EditText
+                    android:id="@+id/ee_tag_input"
+                    android:layout_width="100dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="6dp"
+                    android:background="@null"
+                    android:fontFamily="@font/font_ibm_plex_mono"
+                    android:hint="add tag"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:textColor="?attr/shelfyTextPrimary"
+                    android:textSize="11.5sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Sticky bottom bar -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/hairline"
+        android:background="?attr/shelfyRule" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/shelfyBackgroundTranslucent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp">
+
+        <TextView
+            android:id="@+id/ee_word_count"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/font_ibm_plex_mono"
+            android:text="0 words"
+            android:textColor="?attr/shelfyTextSecondary"
+            android:textSize="10.5sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/ee_draft_btn"
+            style="@style/Widget.Shelfy.Button.Outline"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/btn_md"
+            android:layout_marginEnd="10dp"
+            android:paddingHorizontal="16dp"
+            android:text="Draft" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/ee_publish_btn"
+            style="@style/Widget.Shelfy.Button.Primary"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/btn_md"
+            android:paddingHorizontal="16dp"
+            android:text="Publish entry" />
+    </LinearLayout>
+</LinearLayout>
